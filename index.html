@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datos de transferencia · Jesús Yanes</title>
+<meta name="description" content="Datos de transferencia de Jesús Yanes — Buen Calibre Studio Offbarbers.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💈</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff;--mist:#f6f6f5;--line:#e8e8e5;--ink:#111317;--soft:#6d717a;--pole-red:#b3322f;--pole-blue:#24408a;--ok:#2f6b4f;
+--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;min-height:100vh;-webkit-font-smoothing:antialiased}
+.pole{height:6px;background:repeating-linear-gradient(-45deg,var(--pole-red) 0 12px,#fff 12px 24px,var(--pole-blue) 24px 36px,#fff 36px 48px)}
+main{max-width:560px;margin:0 auto;padding:48px 20px 64px}
+header{margin-bottom:28px}
+.brand{font-size:.9rem;font-weight:500;color:var(--soft);margin-bottom:10px}
+h1{font-weight:600;font-size:clamp(1.9rem,6.5vw,2.5rem);line-height:1.1;letter-spacing:-.03em}
+.lead{margin-top:12px;color:var(--soft);font-size:.95rem}
+.card{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card-head{padding:18px 20px;border-bottom:1px solid var(--line)}
+.card-head h2{font-weight:600;font-size:1.2rem;letter-spacing:-.02em;line-height:1.25}
+.card-head p{color:var(--soft);font-size:.9rem;margin-top:2px}
+dl{padding:2px 20px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row>div{min-width:0}
+dt{font-size:.8rem;color:var(--soft)}
+dd{font-weight:500;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;margin-top:1px}
+.copy{flex:0 0 auto;font:inherit;font-size:.82rem;font-weight:500;color:var(--ink);background:var(--mist);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.copy:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.copy.done{background:var(--ok);border-color:var(--ok);color:#fff}
+.all{display:block;width:100%;font:inherit;font-weight:500;font-size:.92rem;color:#fff;background:var(--ink);border:0;padding:15px;cursor:pointer;transition:background .15s}
+.all:hover{background:#2a2d34}
+.all.done{background:var(--ok)}
+.copy:focus-visible,.all:focus-visible{outline:2px solid var(--pole-blue);outline-offset:2px}
+footer{margin-top:24px;color:var(--soft);font-size:.85rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="pole" aria-hidden="true"></div>
+<main>
+  <header>
+    <p class="brand">Buen Calibre Studio Offbarbers</p>
+    <h1>Datos de transferencia</h1>
+    <p class="lead">Copia los datos que necesites para hacer tu transferencia.</p>
+  </header>
+  <article class="card">
+    <div class="card-head"><h2>Jesús Yanes</h2><p>Bci / Banco Crédito e Inversiones</p></div>
+    <dl>
+      <div class="row"><div><dt>Titular</dt><dd>Jesús Yanes</dd></div><button type="button" class="copy" data-copy="Jesús Yanes" aria-label="Copiar titular">Copiar</button></div>
+      <div class="row"><div><dt>RUT</dt><dd>26.885.493-2</dd></div><button type="button" class="copy" data-copy="26.885.493-2" aria-label="Copiar rut">Copiar</button></div>
+      <div class="row"><div><dt>Banco</dt><dd>Bci / Banco Crédito e Inversiones</dd></div><button type="button" class="copy" data-copy="Bci / Banco Crédito e Inversiones" aria-label="Copiar banco">Copiar</button></div>
+      <div class="row"><div><dt>Tipo de cuenta</dt><dd>Cuenta Vista</dd></div><button type="button" class="copy" data-copy="Cuenta Vista" aria-label="Copiar tipo de cuenta">Copiar</button></div>
+      <div class="row"><div><dt>N° de cuenta</dt><dd>777026885493</dd></div><button type="button" class="copy" data-copy="777026885493" aria-label="Copiar n° de cuenta">Copiar</button></div>
+      <div class="row"><div><dt>Correo</dt><dd>yanesjesus1993@gmail.com</dd></div><button type="button" class="copy" data-copy="yanesjesus1993@gmail.com" aria-label="Copiar correo">Copiar</button></div>
+    </dl>
+    <button type="button" class="all" data-all="Titular: Jesús Yanes&#10;RUT: 26.885.493-2&#10;Banco: Bci / Banco Crédito e Inversiones&#10;Tipo de cuenta: Cuenta Vista&#10;N° de cuenta: 777026885493&#10;Correo: yanesjesus1993@gmail.com">Copiar todos los datos</button>
+  </article>
+  <footer>Revisa los datos antes de confirmar la transferencia.</footer>
+</main>
+<script>
+async function copiar(t){
+  try{await navigator.clipboard.writeText(t);return true}
+  catch(e){
+    const a=document.createElement("textarea");
+    a.value=t;a.style.position="fixed";a.style.opacity="0";
+    document.body.appendChild(a);a.select();
+    let ok=false;try{ok=document.execCommand("copy")}catch(_){}
+    a.remove();return ok;
+  }
+}
+function feedback(b,o){
+  b.classList.add("done");b.textContent="Copiado";
+  setTimeout(()=>{b.classList.remove("done");b.textContent=o},1600);
+}
+document.querySelectorAll(".copy").forEach(b=>{
+  b.addEventListener("click",async()=>{if(await copiar(b.dataset.copy))feedback(b,"Copiar")});
+});
+document.querySelector(".all").addEventListener("click",async e=>{
+  const b=e.currentTarget;
+  if(await copiar(b.dataset.all))feedback(b,"Copiar todos los datos");
+});
+</script>
+</body>
+</html>
